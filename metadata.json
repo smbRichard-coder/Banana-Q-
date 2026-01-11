@@ -1,0 +1,5 @@
+{
+  "name": "Banana Q",
+  "description": "A NanoBanana-powered image generation app with style and aspect ratio controls.",
+  "requestFramePermissions": []
+}
